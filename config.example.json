@@ -1,0 +1,8 @@
+{
+    "filament_gram_price": 0.35,
+    "hourly_print_rate": 30.0,
+    "fixed_cost": 20.0,
+    "profit_margin": 1.5,
+    "default_count": 10,
+    "headless": false
+}
